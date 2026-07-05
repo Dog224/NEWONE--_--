@@ -6,7 +6,7 @@
 
 body {
     background: #060608;
-    background-image: radial-gradient(circle at center, #2b0404 0%, #060608 100%);
+    background-image: url(images-2.jpeg);
     font-family: 'Noto Sans JP', 'Syncopate', sans-serif;
     display: flex;
     justify-content: center;
@@ -17,15 +17,14 @@ body {
 
 /* --- CONTENEDOR CON BORDES DESVANECIDOS --- */
 .canvas-container {
-    width: 95vw;
-    height: 53.43vw; 
-    max-width: 1200px;
-    max-height: 675px;
+    width: 100%;
+    height: 100%;
     display: grid;
     grid-template-columns: 45% 42% 13%;
     background-image: url('ChatGPT Image Jul 4, 2026 at 07_43_30 PM.png');
     background-size: cover;
     background-position: center;
+    background-position-y:25%;
     position: relative;
     
     /* El secreto: múltiples capas de sombras y difuminado para romper el rectángulo rígido */
@@ -159,7 +158,7 @@ body {
     margin-bottom: 8px;
     display: block;
     text-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
-    margin-left: 37%;
+    margin-left: 27%;
 }
 
 .numeric-badge {
